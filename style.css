@@ -1,0 +1,51 @@
+body {
+    background-color:#FFFFFF;
+}
+.important{
+    color: #FF7A00;
+}
+.peace {
+    color: #FF7A00;
+}
+.love {
+    color: #FF7A00;
+}
+.Mianoka {
+    color: #14213d;
+}
+.bruh {
+float: right;
+width: 500px;
+background-color: #14213d;
+padding: 10px;
+border: 1px solid black;
+}
+.bruh:hover{
+    transform: scale(1.3);
+    transition: 2s;
+}
+.Mamina {
+    position: fixed;
+    bottom: -1;
+    left: 0;
+    margin: 5px;
+    background-color:#E5E5E5;
+    padding: 5px;
+    border: 1px;
+}
+.Mamina:hover{
+    transform: scale(1.1);
+    transition: 2s;
+}
+.basket {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin: 5px;
+    background-color: #FF7A00;
+    padding: 5px;
+    border: 1px;
+}
+.babe {
+    color: #FFFFFF;
+}
